@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">BABY</string>
+    <string name="accessibility_service_label">BABY Phone Control</string>
+    <string name="accessibility_service_description">Lets BABY navigate screens, scroll, tap visible buttons, type text, and read on-screen content only when you invoke a voice command.</string>
+    <string name="notification_listener_label">BABY Notification Reader</string>
+    <string name="notif_channel_wake_word">BABY Wake-Word Standby</string>
+    <string name="notif_channel_wake_word_desc">Shows when BABY is actively listening on-device for your wake phrase.</string>
+    <string name="notif_wake_word_title">BABY is in low-power standby</string>
+    <string name="notif_wake_word_text">On-device audio only. Tap Stop anytime to disable microphone access.</string>
+    <string name="notif_channel_screen_capture">BABY One-Shot Screen Capture</string>
+    <string name="notif_channel_screen_capture_desc">Shown briefly when you approve a single screenshot for BABY to explain your screen.</string>
+    <string name="notif_screen_capture_title">Capturing screen once…</string>
+    <string name="notif_screen_capture_text">Your approved screenshot is analyzed once and not saved.</string>
+    <string name="notif_action_stop">Baby Stop</string>
+    <string name="nav_home">Assistant</string>
+    <string name="nav_screen">Screen</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_settings">Settings</string>
+    <string name="emergency_stop">Baby Stop</string>
+    <string name="status_online">Gemini Online</string>
+    <string name="status_offline">Offline Mode</string>
+    <string name="status_owner_verified">Owner Verified</string>
+    <string name="status_voice_locked">Voice Profile Active</string>
+    <string name="status_not_enrolled">Enroll Voice</string>
+</resources>

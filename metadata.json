@@ -1,0 +1,6 @@
+{
+  "name": "BABY",
+  "description": "Private, voice-first personal AI Android assistant with speaker verification, Tamil/English/Tanglish conversation, wake-word detection, and native phone control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="baby_navy_bg">#FF070B19</color>
+    <color name="baby_surface">#FF0E152B</color>
+    <color name="baby_electric_blue">#FF29B6FF</color>
+    <color name="baby_violet">#FF8B5CF6</color>
+    <color name="baby_cyan">#FF00E5FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
